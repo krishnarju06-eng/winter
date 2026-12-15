@@ -1,0 +1,58 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2102 >>
+stream
+BT /F2 22 Tf 50 750 Td (KRISHNA RAJU) Tj ET
+BT /F1 11 Tf 50 730 Td (Information Technology Student | Aspiring Software Developer | ML Enthusiast) Tj ET
+BT /F1 9 Tf 50 712 Td (Email: krishnaraju.contact@example.com | GitHub: github.com/krishnaraju-dev | LinkedIn: linkedin.com/in/krishnaraju-dev) Tj ET
+BT /F1 9 Tf 50 698 Td (--------------------------------------------------------------------------------------------------------) Tj ET
+BT /F2 12 Tf 50 676 Td (OBJECTIVE) Tj ET
+BT /F1 10 Tf 50 660 Td (I aspire to become a skilled software engineer and build innovative, practical technology) Tj ET
+BT /F1 10 Tf 50 646 Td (solutions. Interested in software development, machine learning, web technologies, and) Tj ET
+BT /F1 10 Tf 50 632 Td (exploring new technologies.) Tj ET
+BT /F2 12 Tf 50 606 Td (EDUCATION) Tj ET
+BT /F2 10 Tf 50 590 Td (Bachelor of Technology \(B.Tech\) - Information Technology) Tj ET
+BT /F1 10 Tf 50 576 Td (Vishwajyothi College of Engineering and Technology) Tj ET
+BT /F1 10 Tf 50 562 Td (APJ Abdul Kalam Technological University \(KTU\) | Currently pursuing - S5) Tj ET
+BT /F2 12 Tf 50 536 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 10 Tf 50 520 Td (Programming: C, Python, Java | Web Development: HTML5, CSS3, JavaScript) Tj ET
+BT /F1 10 Tf 50 506 Td (Database: SQL, MongoDB | Tools: Git, GitHub, VS Code, Jupyter Notebook, Anaconda) Tj ET
+BT /F1 10 Tf 50 492 Td (Machine Learning: ML Fundamentals, Data Preprocessing, Data Analysis, Scikit-learn) Tj ET
+BT /F2 12 Tf 50 466 Td (PROJECTS) Tj ET
+BT /F1 10 Tf 50 450 Td (1. Sentiment Analysis of Product Reviews \(Python, Flask, Pandas, Scikit-learn, NLTK\)) Tj ET
+BT /F1 10 Tf 50 436 Td (2. SocialHub - Social Media Website \(HTML, CSS, JavaScript\)) Tj ET
+BT /F1 10 Tf 50 422 Td (3. Machine Learning Projects \(Python, NumPy, Pandas, Matplotlib, Scikit-learn\)) Tj ET
+BT /F2 12 Tf 50 396 Td (CERTIFICATIONS & ACHIEVEMENTS) Tj ET
+BT /F1 10 Tf 50 380 Td (- NPTEL Cloud Computing - NPTEL Gold Certificate, Top 5% achievement \(as awarded\)) Tj ET
+BT /F1 10 Tf 50 366 Td (- VTL Cloud Computing Examination - ED Plus Gold Certificate) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002405 00000 n 
+0000002475 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2550
+%%EOF
